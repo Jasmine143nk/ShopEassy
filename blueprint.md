@@ -35,10 +35,16 @@ ShopEasy is a modern, responsive, and feature-rich e-commerce application built 
         *   A "Trending Products" section also displayed in a horizontal scroll.
     *   **To-Do:**
         *   Implement navigation from category icons to category-specific product listing pages.
+*   **Product Details:**
+    *   **Implemented:**
+        *   A dedicated screen to view product details, featuring a `SliverAppBar` that collapses to show the product image.
+        *   The screen displays the product's name, rating, price, and a full description.
+        *   Includes a prominent "Add to Cart" button.
+        *   Navigation from the home screen's `ProductCard` is implemented.
 *   **Product Model and Service:**
     *   **Implemented:**
-        *   `Product` model defining the data structure for products (name, price, image, etc.).
-        *   `ProductService` to provide product data. Currently uses a hardcoded list of products.
+        *   `Product` model defining the data structure for products.
+        *   `ProductService` to provide product data (currently hardcoded).
     *   **To-Do:**
         *   Modify `ProductService` to fetch products from a Firebase backend.
 *   **Category Model and Service:**
@@ -47,8 +53,7 @@ ShopEasy is a modern, responsive, and feature-rich e-commerce application built 
         *   `CategoryService` that provides a hardcoded list of categories.
 *   **Reusable Widgets:**
     *   **Implemented:**
-        *   `ProductCard`: A visually appealing widget to display individual product information, including image, name, rating, and price, along with an "Add to Cart" button.
-*   **Product Details:** **To-Do** Comprehensive product page with image galleries, descriptions, reviews, and ratings.
+        *   `ProductCard`: A visually appealing widget to display individual product information.
 *   **Cart:** **To-Do** Add, update, and remove items from the shopping cart.
 *   **Wishlist:** **To-Do** Save favorite products.
 *   **Checkout:** **To-Do** Seamless checkout process with address selection and payment gateway integration.
@@ -64,21 +69,19 @@ ShopEasy is a modern, responsive, and feature-rich e-commerce application built 
 ## Current Plan
 
 ### Completed Steps
-*   Set up the project structure.
-*   Implemented the application's theme (Light/Dark modes).
-*   Set up Firebase Authentication and implemented the complete authentication flow (login, registration, forgot password, session persistence).
-*   Designed and implemented the Home Screen UI, including a carousel, category list, "Deals of the Day", and "Trending Products" sections.
-*   Created `Product` and `Category` models.
-*   Created `ProductService` and `CategoryService` with hardcoded data.
+*   Set up the project structure and theme.
+*   Implemented the complete authentication flow.
+*   Designed and implemented the Home Screen UI.
+*   Created `Product` and `Category` models and services with hardcoded data.
 *   Created a reusable `ProductCard` widget.
+*   Created the `ProductDetailsScreen` with a dynamic `SliverAppBar` and implemented navigation from the `ProductCard`.
 
 ### Next Steps
-1.  **Product Details Screen:**
-    *   Create a new screen to display detailed information about a selected product.
-    *   Implement navigation from the `ProductCard` on the home screen to this details screen.
-2.  **Cart Functionality:**
+1.  **Cart Functionality:**
     *   Implement the "Add to Cart" functionality on the `ProductCard` and the product details screen.
     *   Create a `Cart` model and a `CartService` to manage the shopping cart state.
     *   Design and create the Cart screen to display items added to the cart.
-3.  **Backend Integration:**
+2.  **Backend Integration:**
     *   Transition `ProductService` and `CategoryService` from hardcoded data to fetch data from Firebase Firestore.
+3.  **Category Navigation:**
+    *   Implement navigation from category icons on the home screen to category-specific product listing pages.
